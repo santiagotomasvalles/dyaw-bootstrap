@@ -1,0 +1,35 @@
+body {
+    padding-top: 70px;
+  }
+  
+  /* HERO */
+  .hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #0d6efd, #212529);
+  }
+  
+  /* foto perfil */
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+  }
+  
+  /* cards animación */
+  .card {
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+  }
+  
+  /* color extra bootstrap personalizado */
+  .text-purple {
+    color: #6f42c1;
+  }
+
+  .project-img {
+    height: 200px;
+    object-fit: cover;
+  }
